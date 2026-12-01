@@ -1,0 +1,3 @@
+# Local-only: old design backup and browser-test logs. Not part of the website.
+_backup-2026-11-25/
+.playwright-mcp/
